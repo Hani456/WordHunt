@@ -1,0 +1,37 @@
+{
+  "name": "Word Hunt",
+  "short_name": "WordHunt",
+  "theme_color": "#c98895",
+  "background_color": "#c98895",
+  "display": "standalone",
+  "scope": "/",
+  "start_url": "/",
+  "icons":[
+    {
+      "src":"maskableicon196.png",
+      "sizes":"196x196",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src":"dictionaryicon192.png",
+      "sizes":"192x192",
+      "type": "image/png"
+    },
+    {
+      "src":"dictionaryicon256.png",
+      "sizes":"256x256",
+      "type": "image/png"
+    },
+    {
+      "src":"dictionaryicon384.png",
+      "sizes":"384x384",
+      "type": "image/png"
+    },
+    {
+      "src":"dictionaryicon512.png",
+      "sizes":"512x512",
+      "type": "image/png"
+    }
+  ]
+}

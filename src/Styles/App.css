@@ -1,0 +1,59 @@
+:root{
+    --theme_color: #c98895; /*db98a5 #ce8896 */
+    --font_type: 'Alice';
+    --toastify-color-info: var(--theme_color); 
+    --toastify-text-color-light: var(--theme_color);
+    --toastify-font-family: var(--font_type);
+}
+
+body{
+    /* background-color: #c98895; */
+    margin : 0;
+    padding : 0;
+    font-family: var(--font_type);
+}
+
+.header{
+    font-size: xx-large;
+    color: var(--theme_color);
+    padding-top: 20px;
+}
+
+.form-control , .form-select{
+    border-color: var(--theme_color);  
+}
+
+.form-control:focus ,.form-select:focus {
+    border-color: var(--theme_color);
+    box-shadow: inset 1px 1px 1px #d4cacc, 1px 1px 8px #ce8896; 
+}
+
+.lbl{
+    color: #c0818e;
+}
+
+.meanings{
+    border: 1px solid #ce8896;
+    border-radius: 10px;
+    padding: 1em;
+    /* background-color: #ce8896; */
+    /* color: white */
+}
+
+.definitions{
+    color: white;
+    font-family: var(--font_type);
+    background-color: #ce8896;
+    border: 1px solid #ce8896;
+    border-radius: 10px;
+}
+
+.clipboard{
+    cursor: pointer;
+    opacity: 0;
+}
+
+.copy :hover{
+    opacity: 1;
+}
+
